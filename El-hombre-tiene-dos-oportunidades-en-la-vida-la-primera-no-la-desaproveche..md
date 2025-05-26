@@ -1,0 +1,1 @@
+El hombre tiene dos oportunidades en la vida la primera no la desaproveche.
